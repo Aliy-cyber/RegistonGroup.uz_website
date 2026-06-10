@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registon Ishlab Chiqarish – Qurilish Kompaniyasi</title>
+  <meta name="description"
+    content="Registon Ishlab Chiqarish M.Ch.J – Samarqanddagi professional qurilish kompaniyasi. Uy va binolar qurilishi." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="nav-logo">
+        <img src="images/logo.png" alt="Registon Group"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+        <span class="logo-fallback">REGISTON ISHLAB CHIQARISH</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" data-i18n="nav.home">Bosh sahifa</a></li>
+        <li><a href="#services" data-i18n="nav.services">Xizmatlar</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Loyihalar</a></li>
+        <li><a href="#completed" data-i18n="nav.completed">Topshirilgan</a></li>
+        <li><a href="#forsale" data-i18n="nav.forsale">Sotuvda</a></li>
+        <li><a href="#about" data-i18n="nav.about">Biz haqimizda</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Bog'lanish</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="uz">UZ</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="#contact" class="btn-gold-sm" data-i18n="nav.cta">Murojaat</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-bg" style="background-image:url('images/hero-bg.png')"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge" data-i18n="hero.badge">Samarqand № 1 Qurilish Kompaniyasi</div>
+      <h1 class="hero-title">
+        <span data-i18n="hero.line1">Orzuyingizdagi</span>
+        <span class="gold-text" data-i18n="hero.line2">uyni quramiz</span>
+      </h1>
+      <p class="hero-sub" data-i18n="hero.sub">Sifat, ishonch va zamonaviy texnologiyalar asosida</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-gold" data-i18n="hero.cta1">Bepul konsultatsiya</a>
+        <a href="#projects" class="btn-outline" data-i18n="hero.cta2">Loyihalarimiz</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="container stats-inner">
+        <div class="stat"><span class="stat-num">10+</span><span class="stat-lbl" data-i18n="stats.years">Yillik
+            tajriba</span></div>
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-lbl" data-i18n="stats.projects">Yakunlangan
+            loyiha</span></div>
+        <div class="stat"><span class="stat-num">500+</span><span class="stat-lbl" data-i18n="stats.clients">Mamnun
+            mijoz</span></div>
+        <div class="stat"><span class="stat-num">100+</span><span class="stat-lbl" data-i18n="stats.workers">Mutaxassis
+            xodim</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-badge" data-i18n="services.badge">Xizmatlarimiz</span>
+        <h2 data-i18n="services.title">Biz nima qilamiz?</h2>
+        <p data-i18n="services.sub">Har bir loyiha — bizning yutug'imiz</p>
+      </div>
+      <div class="services-grid">
+        <div class="svc-card fade-in">
+          <div class="svc-icon"><i class="fas fa-home"></i></div>
+          <h3 data-i18n="svc.s1.t">Uy Qurish</h3>
+          <p data-i18n="svc.s1.d">Turnkey asosida zamonaviy va qulay uylar qurilishi</p>
+        </div>
+        <div class="svc-card fade-in">
+          <div class="svc-icon"><i class="fas fa-building"></i></div>
+          <h3 data-i18n="svc.s2.t">Ko'p Qavatli Binolar</h3>
+          <p data-i18n="svc.s2.d">Zamonaviy ko'p qavatli turar-joy binolarini qurish</p>
+        </div>
+        <div class="svc-card fade-in">
+          <div class="svc-icon"><i class="fas fa-drafting-compass"></i></div>
+          <h3 data-i18n="svc.s3.t">Loyihalash</h3>
+          <p data-i18n="svc.s3.d">Professional arxitektura va dizayn xizmatlari</p>
+        </div>
+        <div class="svc-card fade-in">
+          <div class="svc-icon"><i class="fas fa-tools"></i></div>
+          <h3 data-i18n="svc.s4.t">Ta'mirlash</h3>
+          <p data-i18n="svc.s4.d">Ichki va tashqi ta'mirlash ishlari, dacha va ofis</p>
+        </div>
+        <div class="svc-card fade-in">
+          <div class="svc-icon"><i class="fas fa-hard-hat"></i></div>
+          <h3 data-i18n="svc.s5.t">Qurilish Nazorati</h3>
+          <p data-i18n="svc.s5.d">Sifat nazorati va texnik ko'zatuv xizmatlari</p>
+        </div>
+        <div class="svc-card fade-in">
+          <div class="svc-icon"><i class="fas fa-key"></i></div>
+          <h3 data-i18n="svc.s6.t">Kalit Topshirish</h3>
+          <p data-i18n="svc.s6.d">"Kalit topshirish" tamoyili asosida to'liq qurilish</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section dark-sec">
+    <div class="container">
+      <div class="sec-head light">
+        <span class="sec-badge" data-i18n="projects.badge">Loyihalar</span>
+        <h2 class="white" data-i18n="projects.title">Joriy Loyihalar</h2>
+        <p class="light" data-i18n="projects.sub">Hozir qurilayotgan ob'ektlarimiz</p>
+      </div>
+      <div class="proj-grid">
+        <div class="proj-card fade-in">
+          <div class="proj-img">
+            <img src="images/project1.png" alt="Registon Residence 1" loading="lazy" />
+            <span class="proj-badge building" data-i18n="status.building">Qurilmoqda</span>
+          </div>
+          <div class="proj-body">
+            <h3>Registon Residence 1</h3>
+            <p data-i18n="proj.p1.d">7 qavatli zamonaviy turar-joy majmuasi</p>
+            <div class="proj-meta">
+              <span><i class="fas fa-map-marker-alt"></i> Samarqand</span>
+              <span><i class="fas fa-layer-group"></i> 5 qavat</span>
+              <span><i class="fas fa-door-open"></i> 40 xonadon</span>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-bar">
+                <div class="progress-fill" style="width:65%"></div>
+              </div>
+              <span>65%</span>
+            </div>
+          </div>
+        </div>
+        <div class="proj-card fade-in">
+          <div class="proj-img">
+            <img src="images/project2.png" alt="Registon Villa Park" loading="lazy" />
+            <span class="proj-badge building" data-i18n="status.building">Qurilmoqda</span>
+          </div>
+          <div class="proj-body">
+            <h3>Registon Villa Park</h3>
+            <p data-i18n="proj.p2.d">Hashamatli villa uylar majmuasi</p>
+            <div class="proj-meta">
+              <span><i class="fas fa-map-marker-alt"></i> Samarqand</span>
+              <span><i class="fas fa-layer-group"></i> 2 qavat</span>
+              <span><i class="fas fa-door-open"></i> 20 villa</span>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-bar">
+                <div class="progress-fill" style="width:40%"></div>
+              </div>
+              <span>40%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMPLETED ===== -->
+  <section id="completed" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-badge" data-i18n="completed.badge">Bizning kuchimiz</span>
+        <h2 data-i18n="completed.title">Bajarilgan Ishlar</h2>
+        <p data-i18n="completed.sub">Mijozlarimizga topshirilgan ob'ektlar</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item fade-in">
+          <img src="images/completed1.png" alt="Bajarilgan loyiha" loading="lazy" />
+          <div class="gallery-overlay">
+            <h4>Registon Park — 2023</h4>
+            <p>48 xonadon · 7 qavat</p>
+          </div>
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/project1.png" alt="Bajarilgan loyiha 2" loading="lazy" />
+          <div class="gallery-overlay">
+            <h4>Ibn Sino Residence — 2022</h4>
+            <p>24 xonadon · 5 qavat</p>
+          </div>
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/project2.png" alt="Bajarilgan loyiha 3" loading="lazy" />
+          <div class="gallery-overlay">
+            <h4>Silk Road Villas — 2021</h4>
+            <p>16 villa · 2 qavat</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOR SALE ===== -->
+  <section id="forsale" class="section gold-sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-badge dark" data-i18n="sale.badge">Sotuvda Bor</span>
+        <h2 data-i18n="sale.title">Mavjud Xonadonlar</h2>
+        <p data-i18n="sale.sub">Hozirda sotuvda bo'lgan uy va xonadonlar</p>
+      </div>
+      <div class="sale-grid">
+        <div class="sale-card fade-in">
+          <div class="sale-img">
+            <img src="images/sale1.png" alt="Xonadon 1" loading="lazy" />
+            <span class="sale-badge" data-i18n="sale.available">Sotuvda</span>
+          </div>
+          <div class="sale-body">
+            <h3>3-xonali xonadon</h3>
+            <p class="sale-loc"><i class="fas fa-map-marker-alt"></i> Registon Residence 1, 3-qavat</p>
+            <div class="sale-specs">
+              <div class="spec"><i class="fas fa-ruler-combined"></i><span>95 m²</span></div>
+              <div class="spec"><i class="fas fa-bed"></i><span>3 xona</span></div>
+              <div class="spec"><i class="fas fa-bath"></i><span>2 hammom</span></div>
+            </div>
+            <div class="sale-footer">
+              <span class="sale-price">$75 000</span>
+              <a href="#contact" class="btn-gold-sm" data-i18n="sale.enquire">Murojaat</a>
+            </div>
+          </div>
+        </div>
+        <div class="sale-card fade-in">
+          <div class="sale-img">
+            <img src="images/completed1.png" alt="Xonadon 2" loading="lazy" />
+            <span class="sale-badge" data-i18n="sale.available">Sotuvda</span>
+          </div>
+          <div class="sale-body">
+            <h3>2-xonali xonadon</h3>
+            <p class="sale-loc"><i class="fas fa-map-marker-alt"></i> Registon Residence 1, 2-qavat</p>
+            <div class="sale-specs">
+              <div class="spec"><i class="fas fa-ruler-combined"></i><span>68 m²</span></div>
+              <div class="spec"><i class="fas fa-bed"></i><span>2 xona</span></div>
+              <div class="spec"><i class="fas fa-bath"></i><span>1 hammom</span></div>
+            </div>
+            <div class="sale-footer">
+              <span class="sale-price">$55 000</span>
+              <a href="#contact" class="btn-gold-sm" data-i18n="sale.enquire">Murojaat</a>
+            </div>
+          </div>
+        </div>
+        <div class="sale-card fade-in">
+          <div class="sale-img">
+            <img src="images/project2.png" alt="Villa" loading="lazy" />
+            <span class="sale-badge hot" data-i18n="sale.hot">Eng mashhur</span>
+          </div>
+          <div class="sale-body">
+            <h3>Villa uy</h3>
+            <p class="sale-loc"><i class="fas fa-map-marker-alt"></i> Registon Villa Park</p>
+            <div class="sale-specs">
+              <div class="spec"><i class="fas fa-ruler-combined"></i><span>250 m²</span></div>
+              <div class="spec"><i class="fas fa-bed"></i><span>5 xona</span></div>
+              <div class="spec"><i class="fas fa-bath"></i><span>3 hammom</span></div>
+            </div>
+            <div class="sale-footer">
+              <span class="sale-price">$180 000</span>
+              <a href="#contact" class="btn-gold-sm" data-i18n="sale.enquire">Murojaat</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <div class="container about-wrap">
+      <div class="about-img fade-in">
+        <img src="images/hero-bg.png" alt="Biz haqimizda" />
+        <div class="about-badge-float">
+          <span class="about-num">10+</span>
+          <span data-i18n="stats.years">Yillik tajriba</span>
+        </div>
+      </div>
+      <div class="about-text fade-in">
+        <span class="sec-badge" data-i18n="about.badge">Biz haqimizda</span>
+        <h2 data-i18n="about.title">Registon Ishlab Chiqarish</h2>
+        <p data-i18n="about.p1">«Registon Ishlab Chiqarish» M.Ch.J. — Samarqand shahrida faoliyat yurituvchi yetakchi
+          qurilish kompaniyasidir. Biz mijozlarimizga yuqori sifatli, zamonaviy va qulay uy-joylar qurishni taklif
+          qilamiz.</p>
+        <p data-i18n="about.p2">Kompaniyamiz 10 yildan ortiq tajribaga ega bo'lib, 50 dan ziyod muvaffaqiyatli
+          loyihalarni amalga oshirgan. Har bir qurilish ob'ektida zamonaviy texnologiyalar va sifatli materiallar
+          qo'llaniladi.</p>
+        <div class="about-values">
+          <div class="value"><i class="fas fa-shield-alt"></i><span data-i18n="about.v1">Yuqori Sifat</span></div>
+          <div class="value"><i class="fas fa-handshake"></i><span data-i18n="about.v2">Ishonchlilik</span></div>
+          <div class="value"><i class="fas fa-clock"></i><span data-i18n="about.v3">O'z Vaqtida</span></div>
+          <div class="value"><i class="fas fa-award"></i><span data-i18n="about.v4">Kafolat</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="section dark-sec why-sec">
+    <div class="container">
+      <div class="sec-head light">
+        <span class="sec-badge" data-i18n="why.badge">Afzalliklarimiz</span>
+        <h2 class="white" data-i18n="why.title">Nega aynan biz?</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card fade-in">
+          <i class="fas fa-certificate"></i>
+          <h4 data-i18n="why.w1.t">Litsenziyalangan</h4>
+          <p data-i18n="why.w1.d">Barcha qurilish turlari bo'yicha rasmiy litsenziya va ruxsatnomalar</p>
+        </div>
+        <div class="why-card fade-in">
+          <i class="fas fa-users-cog"></i>
+          <h4 data-i18n="why.w2.t">Tajribali Jamoa</h4>
+          <p data-i18n="why.w2.d">100+ tajribali muhandis, arxitektor va quruvchilar</p>
+        </div>
+        <div class="why-card fade-in">
+          <i class="fas fa-cubes"></i>
+          <h4 data-i18n="why.w3.t">Sifatli Material</h4>
+          <p data-i18n="why.w3.d">Faqat sertifikatlangan va yuqori sifatli qurilish materiallari</p>
+        </div>
+        <div class="why-card fade-in">
+          <i class="fas fa-percentage"></i>
+          <h4 data-i18n="why.w4.t">Qulay To'lov</h4>
+          <p data-i18n="why.w4.d">100$ va Boshlang'ich to'lov orqali foizsiz bo'lib to'lash orqali uy olish imkoniyati</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-badge" data-i18n="contact.badge">Bog'lanish</span>
+        <h2 data-i18n="contact.title">Biz bilan bog'laning</h2>
+        <p data-i18n="contact.sub">Bepul konsultatsiya va bizdagi imkoniyatni bilish uchun murojaat qiling</p>
+      </div>
+      <div class="contact-wrap">
+        <div class="contact-info fade-in">
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4 data-i18n="contact.phone">Telefon</h4>
+              <a href="tel:+998996750016">+998 99 675 00 16</a><br />
+              <a href="tel:+998933410016">+998 93 341 00 16</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4 data-i18n="contact.address">Manzil</h4>
+              <p>Samarqand shahar, Ibn Sino ko'chasi, 12-uy</p>
+              <p class="muted" data-i18n="contact.landmark">Mo'ljal: Samarqand Aeroporti, Yuksalish supermarketi</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fab fa-instagram"></i></div>
+            <div>
+              <h4>Instagram</h4>
+              <a href="https://instagram.com/Registon_Group" target="_blank">@Registon_Group</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4 data-i18n="contact.hours">Ish vaqti</h4>
+              <p data-i18n="contact.hoursval">Du–Sha: 08:00 – 19:00</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form fade-in" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i18n="form.name">Ismingiz</label>
+              <input type="text" id="name" placeholder="Ism Familiya" required />
+            </div>
+            <div class="form-group">
+              <label data-i18n="form.phone">Telefon</label>
+              <input type="tel" id="phone" placeholder="+998 XX XXX XX XX" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-i18n="form.subject">Mavzu</label>
+            <select id="subject">
+              <option data-i18n="form.opt1">Uy qurish</option>
+              <option data-i18n="form.opt2">Xonadon sotib olish</option>
+              <option data-i18n="form.opt3">Ta'mirlash</option>
+              <option data-i18n="form.opt4">Loyihalash</option>
+              <option data-i18n="form.opt5">Boshqa</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label data-i18n="form.message">Xabar</label>
+            <textarea id="message" rows="4" placeholder="Xabaringizni yozing..."></textarea>
+          </div>
+          <button type="submit" class="btn-gold full" data-i18n="form.send">Yuborish</button>
+          <div class="form-success" id="formSuccess" style="display:none" data-i18n="form.success">✅ Xabaringiz qabul
+            qilindi! Tez orada bog'lanamiz.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <img src="images/logo.png" alt="Registon" onerror="this.style.display='none'" height="60" />
+        <span class="footer-logo-text">"REGISTON ISHLAB CHIQARISH"<br /><small>qurilish kompaniyasi</small></span>
+      </div>
+      <div class="footer-links">
+        <h5 data-i18n="footer.nav">Sahifalar</h5>
+        <ul>
+          <li><a href="#home" data-i18n="nav.home">Bosh sahifa</a></li>
+          <li><a href="#services" data-i18n="nav.services">Xizmatlar</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Loyihalar</a></li>
+          <li><a href="#forsale" data-i18n="nav.forsale">Sotuvda bor</a></li>
+          <li><a href="#about" data-i18n="nav.about">Biz haqimizda</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h5 data-i18n="footer.contacts">Aloqa</h5>
+        <p><i class="fas fa-phone-alt"></i> <a href="tel:+998996750016">+998 99 675 00 16</a></p>
+        <p><i class="fas fa-phone-alt"></i> <a href="tel:+998933410016">+998 93 341 00 16</a></p>
+        <p><i class="fas fa-map-marker-alt"></i> Ibn Sino ko'chasi 12, Samarqand</p>
+        <p><i class="fab fa-instagram"></i> <a href="https://instagram.com/Registon_Group"
+            target="_blank">@Registon_Group</a></p>
+      </div>
+      <div class="footer-social">
+        <h5 data-i18n="footer.follow">Ijtimoiy Tarmoqlar</h5>
+        <div class="social-icons">
+          <a href="https://instagram.com/Registon_Group" target="_blank" class="soc-btn"><i
+              class="fab fa-instagram"></i></a>
+          <a href="https://t.me/Registon_Group" target="_blank" class="soc-btn"><i class="fab fa-telegram"></i></a>
+          <a href="https://wa.me/998996750016" target="_blank" class="soc-btn"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2018 Registon Ishlab Chiqarish M.Ch.J. <span data-i18n="footer.rights">Barcha huquqlar himoyalangan.</span>
+      </p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/998996750016" class="whatsapp-float" target="_blank" title="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <button class="scroll-top" id="scrollTop" title="Yuqoriga">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

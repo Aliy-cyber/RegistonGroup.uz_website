@@ -32,12 +32,32 @@
         <li><a href="#forsale" data-i18n="nav.forsale">Sotuvda</a></li>
         <li><a href="#about" data-i18n="nav.about">Biz haqimizda</a></li>
         <li><a href="#contact" data-i18n="nav.contact">Bog'lanish</a></li>
+        <li class="mobile-only-nav-item">
+          <div class="lang-dropdown mobile-lang">
+            <button class="lang-dropdown-btn">
+              <span class="current-lang-text">UZ</span> <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="lang-dropdown-content">
+              <button class="lang-btn" data-lang="uz">UZ</button>
+              <button class="lang-btn" data-lang="ru">RU</button>
+              <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+          </div>
+        </li>
+        <li class="mobile-only-nav-item">
+          <a href="#contact" class="btn-gold-sm mobile-cta" data-i18n="nav.cta">Murojaat</a>
+        </li>
       </ul>
       <div class="nav-right">
-        <div class="lang-switcher">
-          <button class="lang-btn active" data-lang="uz">UZ</button>
-          <button class="lang-btn" data-lang="ru">RU</button>
-          <button class="lang-btn" data-lang="en">EN</button>
+        <div class="lang-dropdown">
+          <button class="lang-dropdown-btn">
+            <span class="current-lang-text">UZ</span> <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="lang-dropdown-content">
+            <button class="lang-btn" data-lang="uz">UZ</button>
+            <button class="lang-btn" data-lang="ru">RU</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+          </div>
         </div>
         <a href="#contact" class="btn-gold-sm" data-i18n="nav.cta">Murojaat</a>
         <button class="hamburger" id="hamburger" aria-label="Menu">
@@ -455,9 +475,22 @@
     </div>
   </footer>
 
-  <a href="https://wa.me/998996750016" class="whatsapp-float" target="_blank" title="WhatsApp">
-    <i class="fab fa-whatsapp"></i>
-  </a>
+  <!-- Floating Contact Menu -->
+  <div class="floating-contact-menu" id="floatingContactMenu">
+    <div class="floating-menu-items">
+      <a href="tel:+998996750016" class="floating-menu-item call-btn" title="Qo'ng'iroq qilish">
+        <i class="fas fa-phone-alt"></i>
+        <span class="tooltip-text">Qo'ng'iroq qilish</span>
+      </a>
+      <a href="#contact" class="floating-menu-item request-btn" title="Murojaat qoldirish">
+        <i class="fas fa-envelope"></i>
+        <span class="tooltip-text">So'rov qoldirish</span>
+      </a>
+    </div>
+    <button class="floating-menu-toggle" id="floatingMenuToggle" aria-label="Aloqa">
+      <i class="fas fa-phone-alt"></i>
+    </button>
+  </div>
   <button class="scroll-top" id="scrollTop" title="Yuqoriga">
     <i class="fas fa-chevron-up"></i>
   </button>

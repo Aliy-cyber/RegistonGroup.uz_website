@@ -14,7 +14,7 @@ const T = {
     "nav.contact":     "Bog'lanish",
     "nav.cta":         "Murojaat",
     "hero.badge":      "Samarqand № 1 Qurilish Kompaniyasi",
-    "hero.line1":      "Orzuingizdagi",
+    "hero.line1":      "Orzuyingizdagi",
     "hero.line2":      "uyni quramiz",
     "hero.sub":        "Sifat, ishonch va zamonaviy texnologiyalar asosida",
     "hero.cta1":       "Bepul konsultatsiya",
@@ -304,6 +304,14 @@ function applyLang(lang) {
     btn.classList.toggle('active', btn.dataset.lang === lang);
   });
 
+  document.querySelectorAll('.current-lang-text').forEach(el => {
+    el.textContent = lang.toUpperCase();
+  });
+
+  document.querySelectorAll('.lang-dropdown').forEach(dropdown => {
+    dropdown.classList.remove('active');
+  });
+
   // Update page title & description
   const titles = {
     uz: 'Registon Ishlab Chiqarish – Qurilish Kompaniyasi | Samarqand',
@@ -439,6 +447,59 @@ const statsObserver = new IntersectionObserver(entries => {
   }
 }, { threshold: 0.5 });
 if (statsSection) statsObserver.observe(statsSection);
+
+// ---- FLOATING CONTACT MENU ----
+const menuToggle = document.getElementById('floatingMenuToggle');
+const contactMenu = document.getElementById('floatingContactMenu');
+
+if (menuToggle && contactMenu) {
+  menuToggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    contactMenu.classList.toggle('active');
+    
+    const toggleIcon = menuToggle.querySelector('i');
+    if (contactMenu.classList.contains('active')) {
+      toggleIcon.className = 'fas fa-times'; // close icon
+    } else {
+      toggleIcon.className = 'fas fa-phone-alt'; // phone icon
+    }
+  });
+
+  // Close when clicking outside
+  document.addEventListener('click', () => {
+    contactMenu.classList.remove('active');
+    const toggleIcon = menuToggle.querySelector('i');
+    if (toggleIcon) {
+      toggleIcon.className = 'fas fa-phone-alt';
+    }
+  });
+}
+
+// ---- LANGUAGE DROPDOWN ----
+document.querySelectorAll('.lang-dropdown-btn').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    
+    // Close other dropdowns
+    const currentDropdown = btn.closest('.lang-dropdown');
+    document.querySelectorAll('.lang-dropdown').forEach(dropdown => {
+      if (dropdown !== currentDropdown) {
+        dropdown.classList.remove('active');
+      }
+    });
+    
+    if (currentDropdown) {
+      currentDropdown.classList.toggle('active');
+    }
+  });
+});
+
+// Close dropdowns on outside click
+document.addEventListener('click', () => {
+  document.querySelectorAll('.lang-dropdown').forEach(dropdown => {
+    dropdown.classList.remove('active');
+  });
+});
 
 // ---- INIT ----
 const savedLang = localStorage.getItem('registon-lang') || 'uz';
